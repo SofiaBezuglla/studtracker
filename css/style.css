@@ -1,0 +1,32 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f2f5f9;
+    color: #24364b;
+}
+header, footer {
+    background: #345b8c;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+nav a {
+    display: inline-block;
+    color: white;
+    margin: 8px;
+    text-decoration: none;
+}
+main {
+    max-width: 850px;
+    margin: auto;
+    padding: 24px;
+}
+section {
+    margin-top: 28px;
+}
+.task-card {
+    background: white;
+    padding: 16px;
+    margin-bottom: 10px;
+    border-left: 4px solid #345b8c;
+}
